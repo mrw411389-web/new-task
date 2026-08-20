@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amr Mohamed El-Haddad — Full-Stack Developer</title>
+<meta name="description" content="Amr Mohamed El-Haddad — Full-Stack Developer specializing in PHP, Laravel, SQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="site-header">
+  <nav class="navbar" aria-label="Primary navigation">
+    <a href="#home" class="logo" aria-label="Amr El-Haddad — home">
+      <span class="logo-bracket">&lt;</span>AEH<span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-burger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </label>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <div class="hero-grid">
+    <div class="hero-content">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>// available_for_work.status = true</p>
+      <h1 class="hero-title">
+        Amr Mohamed<br><span class="text-accent">El-Haddad</span>
+      </h1>
+      <p class="hero-role">Full-Stack Developer <span class="sep">·</span> PHP &amp; Laravel <span class="sep">·</span> SQL</p>
+      <p class="hero-desc">Building practical digital solutions with clean code, thoughtful design, and a problem-solving mindset.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="#contact" class="btn btn-outline">Let's Work Together</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="false">
+      <div class="portrait-frame">
+        <div class="portrait-bar">
+          <span class="tab-dot red"></span>
+          <span class="tab-dot yellow"></span>
+          <span class="tab-dot green"></span>
+          <span class="portrait-bar-title">profile.jpg</span>
+        </div>
+        <div class="portrait-image">
+          <img src="./WhatsApp Image 2026-08-20 at 4.58.55 PM.jpeg" alt="Portrait of Amr Mohamed El-Haddad" onerror="this.parentElement.classList.add('no-image')">
+          <div class="portrait-placeholder">
+            <span>AE</span>
+            <p>Add your photo:<br><code>assets/profile.jpg</code></p>
+          </div>
+        </div>
+        <div class="portrait-footer">
+          <span class="blinking-cursor" aria-hidden="true">&#9646;</span>
+          <span>role: "Full-Stack Developer"</span>
+        </div>
+      </div>
+      <div class="glow-orb" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span></span>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <div class="section-inner">
+    <p class="eyebrow">// 01_about</p>
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <p class="about-text">
+        I'm Amr Mohamed El-Haddad, a Full-Stack Developer with a strong foundation in Computer Science and web technologies. My journey started with a curiosity for how things work behind the screen, and it evolved into a passion for building systems that are both functional and meaningful.
+      </p>
+      <p class="about-text">
+        I believe in writing clean, maintainable code and creating solutions that solve real problems. Whether it's a web application or a backend system, I approach every project with a problem-solving mindset and a commitment to quality. I'm constantly learning, experimenting, and pushing myself to grow as a developer.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education" class="section section-alt">
+  <div class="section-inner">
+    <p class="eyebrow">// 02_education</p>
+    <h2 class="section-title">Education</h2>
+
+    <div class="edu-card">
+      <div class="edu-marker" aria-hidden="true"></div>
+      <div class="edu-body">
+        <div class="edu-head">
+          <div>
+            <h3>Bachelor's Degree in Information Technology</h3>
+            <p class="edu-org">Assiut International Technological University</p>
+          </div>
+          <span class="edu-period">2023 — 2027</span>
+        </div>
+        <ul class="edu-focus">
+          <li>Software Development</li>
+          <li>Web Development</li>
+          <li>Databases</li>
+          <li>Information Technology</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section">
+  <div class="section-inner">
+    <p class="eyebrow">// 03_skills</p>
+    <h2 class="section-title">Skills &amp; Technologies</h2>
+
+    <div class="skills-grid">
+      <article class="skill-card">
+        <h3 class="skill-cat">Programming &amp; Web Development</h3>
+        <div class="tag-list">
+          <span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">HTML5</span>
+          <span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span>
+          <span class="tag">C#</span><span class="tag">SQL</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <h3 class="skill-cat">Backend &amp; Database</h3>
+        <div class="tag-list">
+          <span class="tag">Laravel</span><span class="tag">REST API Concepts</span><span class="tag">SQL Server</span>
+          <span class="tag">MySQL</span><span class="tag">Database Design</span><span class="tag">CRUD Operations</span>
+          <span class="tag">Authentication &amp; Authorization</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <h3 class="skill-cat">Tools &amp; Technologies</h3>
+        <div class="tag-list">
+          <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Linux</span>
+          <span class="tag">VS Code</span><span class="tag">Visual Studio</span><span class="tag">SQL Server Management Studio</span>
+          <span class="tag">XAMPP</span><span class="tag">phpMyAdmin</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section section-alt">
+  <div class="section-inner">
+    <p class="eyebrow">// 04_experience</p>
+    <h2 class="section-title">Work Experience</h2>
+
+    <div class="exp-list">
+      <article class="exp-card">
+        <div class="exp-head">
+          <h3>NTI Full Stack PHP Training</h3>
+          <span class="exp-tag">Training - 120 Hours</span>
+        </div>
+        <p class="exp-org">National Telecommunication Institute (NTI)</p>
+        <p class="exp-desc">Comprehensive 120-hour full-stack web development training covering PHP, Laravel, frontend technologies, backend development, and database integration. Built multiple projects including an e-commerce platform and a content management system.</p>
+      </article>
+
+      <article class="exp-card">
+        <div class="exp-head">
+          <h3>Summer Training &amp; Practical Experience</h3>
+          <span class="exp-tag">Summer Training</span>
+        </div>
+        <p class="exp-org">El Beheira Electricity Distribution Company</p>
+        <p class="exp-desc">Completed summer practical training with exposure to real-world IT and technical environments. Gained experience in professional workflows, troubleshooting, network infrastructure, and applying technical knowledge in a corporate setting.</p>
+      </article>
+
+      <article class="exp-card">
+        <div class="exp-head">
+          <h3>Independent Development &amp; Technical Projects</h3>
+          <span class="exp-tag">Self-Directed</span>
+        </div>
+        <p class="exp-org">Full-Stack &amp; Software Development Projects</p>
+        <p class="exp-desc">Developed academic and personal projects including a student housing management system, e-commerce platform, and responsive websites to apply programming, database, backend, and web development concepts in practical scenarios.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="section">
+  <div class="section-inner">
+    <p class="eyebrow">// 05_services</p>
+    <h2 class="section-title">Offered Services</h2>
+
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 5h18v13H3z" stroke="currentColor" stroke-width="1.5"/><path d="M3 9h18" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Web Development</h3>
+        <p>Building responsive and modern websites tailored to business and personal needs.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Backend Development</h3>
+        <p>Developing structured backend systems and web applications using modern development practices.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="6" rx="8" ry="3" stroke="currentColor" stroke-width="1.5"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6" stroke="currentColor" stroke-width="1.5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Database Development</h3>
+        <p>Designing and managing structured relational databases for reliable and organized data management.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>API Development</h3>
+        <p>Building backend APIs and integrating applications with reliable data services.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l1.8 4.9L19 8l-4.2 3.1L16 17l-4-3-4 3 1.2-5.9L5 8l5.2-1.1L12 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Website Maintenance</h3>
+        <p>Fixing issues, improving existing websites, and maintaining reliable website functionality.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS (centerpiece) ============ -->
+<section id="projects" class="section section-alt projects-section">
+  <div class="section-inner">
+    <p class="eyebrow">// 06_projects</p>
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-sub">A selection of full-stack and front-end work.</p>
+
+    <div class="projects-grid">
+
+      <!-- Project 01: Arsha Website -->
+      <article class="project-card">
+        <div class="project-media">
+          <img src="./Screenshot 2026-08-20 221223.png" alt="Arsha Website Project" class="project-img" onerror="this.style.display='none'">
+        </div>
+        <div class="project-body">
+          <div class="project-top">
+            <h3>Arsha Website</h3>
+            <span class="project-status">Completed</span>
+          </div>
+          <p class="project-role">Role — Front-End Development</p>
+          <p class="project-desc">A modern responsive business website built with Bootstrap. Designed and developed all sections including Home, About, Services, Portfolio, Team, Pricing, Blog, and Contact with a clean and professional user interface.</p>
+          <div class="tag-list small">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/mrw411389-web/arsha.git" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://mrw411389-web.github.io/arsha/" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 02: Analgia E-Commerce -->
+      <article class="project-card">
+        <div class="project-media">
+          <img src="./Screenshot 2026-08-20 221203.png" alt="Analgia E-Commerce Project" class="project-img" onerror="this.style.display='none'">
+        </div>
+        <div class="project-body">
+          <div class="project-top">
+            <h3>Analgia E-Commerce</h3>
+            <span class="project-status">Completed</span>
+          </div>
+          <p class="project-role">Role — Full-Stack Development</p>
+          <p class="project-desc">An e-commerce platform built with Laravel. I built the Categories, Products, and Brands sections including full CRUD operations, database integration, and admin authentication for content management.</p>
+          <div class="tag-list small">
+            <span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Ahmed-Thabet000/NTI_2026_final_project_DashBoard.git" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn btn-ghost" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 03: Student Housing Management System -->
+      <article class="project-card">
+        <div class="project-media">
+          <img src="./Screenshot 2026-08-20 220336.png" alt="Student Housing Management System" class="project-img" onerror="this.style.display='none'">
+        </div>
+        <div class="project-body">
+          <div class="project-top">
+            <h3>Student Housing Management System</h3>
+            <span class="project-status">Completed</span>
+          </div>
+          <p class="project-role">Role — Full-Stack Development (Solo)</p>
+          <p class="project-desc">
+            A comprehensive housing management system built from scratch for a charitable association. Features include student registration, payment tracking, occupancy management, revenue monitoring, and a full admin dashboard with real-time statistics.
+          </p>
+          <div class="tag-list small">
+            <span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span><span class="tag">Dashboard</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/mrw411389-web/ramly_dorm.git" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn btn-ghost" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements" class="section">
+  <div class="section-inner">
+    <p class="eyebrow">// 07_achievements</p>
+    <h2 class="section-title">Achievements &amp; Training</h2>
+
+    <div class="achieve-grid">
+      <article class="achieve-card">
+        <h3>NTI Full Stack PHP Training</h3>
+        <ul>
+          <li>120 Hours Comprehensive Training</li>
+          <li>Full Stack Web Development</li>
+          <li>PHP &amp; Laravel</li>
+          <li>Frontend Development</li>
+          <li>Backend Development</li>
+          <li>Database Integration</li>
+        </ul>
+      </article>
+
+      <article class="achieve-card">
+        <h3>Web Development Training</h3>
+        <ul>
+          <li>HTML &amp; CSS</li>
+          <li>JavaScript / ES6</li>
+          <li>PHP</li>
+          <li>Laravel</li>
+          <li>Full-Stack Web Development</li>
+        </ul>
+      </article>
+
+      <article class="achieve-card">
+        <h3>Technical Training</h3>
+        <p class="achieve-org">El Beheira Electricity Distribution Company</p>
+        <p class="achieve-desc">Practical technical training and professional exposure.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REFERENCES ============ -->
+<section id="references" class="section section-alt">
+  <div class="section-inner">
+    <p class="eyebrow">// 08_references</p>
+    <h2 class="section-title">Professional References</h2>
+    <div class="reference-placeholder">
+      <p>Client and colleague references will be added here as they become available.</p>
+      <p class="reference-note">If you've worked with me and would like to share a reference, feel free to get in touch.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta-section">
+  <div class="section-inner cta-inner">
+    <h2>Let's Build Something Great Together.</h2>
+    <p>Have a project, an idea, or a technical challenge? I'd love to turn it into a reliable and effective digital solution.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View My Projects</a>
+      <a href="#contact" class="btn btn-outline">Let's Work Together</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section">
+  <div class="section-inner">
+    <p class="eyebrow">// 09_contact</p>
+    <h2 class="section-title">Get In Touch</h2>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Amr Mohamed El-Haddad</h3>
+        <p class="contact-location">Egypt</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:mrw411389@gmail.com">mrw411389@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/mrw411389-web" target="_blank" rel="noopener">github.com/mrw411389-web</a>
+          </li>
+          <li>
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/amr-elhdad-7a9068289" target="_blank" rel="noopener">linkedin.com/in/amr-elhdad</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact-actions">
+        <a href="mailto:mrw411389@gmail.com?subject=Project%20Inquiry&body=Hi%20Amr%2C%20I%20came%20across%20your%20portfolio%20and%20I'd%20like%20to%20discuss%20a%20project..." class="btn btn-primary">
+          <i class="fas fa-envelope"></i> Send Email
+        </a>
+        <a href="https://www.linkedin.com/in/amr-elhdad-7a9068289" target="_blank" class="btn btn-outline">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <p>&copy; 2026 Amr Mohamed El-Haddad. Built with HTML5 &amp; CSS3.</p>
+</footer>
+
+</body>
+</html>
